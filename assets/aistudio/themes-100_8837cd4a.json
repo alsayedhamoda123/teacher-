@@ -1,0 +1,4606 @@
+{
+  "schemaVersion": 1,
+  "count": 100,
+  "themes": [
+    {
+      "id": "midnight-indigo",
+      "name": "Midnight Indigo",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Cairo",
+        "googleFamily": "Cairo:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#7C93FF",
+        "onPrimary": "#0B1020",
+        "primaryContainer": "#27325F",
+        "secondary": "#B07CFF",
+        "background": "#0B1020",
+        "onBackground": "#EEF1FF",
+        "surface": "#141B33",
+        "onSurface": "#EEF1FF",
+        "surfaceVariant": "#1C2547",
+        "textPrimary": "#EEF1FF",
+        "textSecondary": "#9AA6CF",
+        "outline": "#2A3560",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#6C8CFF,#A66CFF)"
+      },
+      "shapes": {
+        "small": 11,
+        "medium": 22,
+        "large": 31,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 32px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #2A3560",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(600px 300px at 90% -5%,rgba(124,147,255,.28),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "emerald-academy",
+      "name": "Emerald Academy",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Tajawal",
+        "googleFamily": "Tajawal:wght@400;500;700;800"
+      },
+      "colors": {
+        "primary": "#0E7C5A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#CDEBDD",
+        "secondary": "#B7791F",
+        "background": "#F2F8F4",
+        "onBackground": "#0F2A1F",
+        "surface": "#FFFFFF",
+        "onSurface": "#0F2A1F",
+        "surfaceVariant": "#E4F1EA",
+        "textPrimary": "#0F2A1F",
+        "textSecondary": "#4F6B5E",
+        "outline": "#D3E4DA",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#0B6B4D,#14825E)"
+      },
+      "shapes": {
+        "small": 7,
+        "medium": 14,
+        "large": 20,
+        "button": 14
+      },
+      "effects": {
+        "elevation": "0 6px 18px rgba(14,124,90,.10)",
+        "cardBorder": "1px solid #D3E4DA",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "sunset-coral",
+      "name": "Sunset Coral",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Readex Pro",
+        "googleFamily": "Readex Pro:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#D63A14",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#FFD9C8",
+        "secondary": "#C77700",
+        "background": "#FFF5EF",
+        "onBackground": "#3A1B12",
+        "surface": "#FFFFFF",
+        "onSurface": "#3A1B12",
+        "surfaceVariant": "#FFE6D9",
+        "textPrimary": "#3A1B12",
+        "textSecondary": "#7F5547",
+        "outline": "#F6D5C6",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#C9330F,#CB4914)"
+      },
+      "shapes": {
+        "small": 13,
+        "medium": 26,
+        "large": 36,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 10px 24px rgba(214,58,20,.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "royal-gold",
+      "name": "Royal Gold",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "El Messiri",
+        "googleFamily": "El Messiri:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#E3B341",
+        "onPrimary": "#1A1304",
+        "primaryContainer": "#3A2E10",
+        "secondary": "#F5D78A",
+        "background": "#120F08",
+        "onBackground": "#FBF3DC",
+        "surface": "#1C170C",
+        "onSurface": "#FBF3DC",
+        "surfaceVariant": "#2A2210",
+        "textPrimary": "#FBF3DC",
+        "textSecondary": "#B9A878",
+        "outline": "#3A2F14",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#C8922A,#F6DC8F)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 8,
+        "large": 11,
+        "button": 8
+      },
+      "effects": {
+        "elevation": "0 0 0 1px rgba(227,179,65,.18)",
+        "cardBorder": "1px solid #3A2F14",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "ocean-teal",
+      "name": "Ocean Teal",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "IBM Plex Sans Arabic",
+        "googleFamily": "IBM Plex Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#07758C",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#BFE9F0",
+        "secondary": "#B45309",
+        "background": "#EEF9FB",
+        "onBackground": "#0A2A33",
+        "surface": "#FFFFFF",
+        "onSurface": "#0A2A33",
+        "surfaceVariant": "#D8F0F4",
+        "textPrimary": "#0A2A33",
+        "textSecondary": "#44707C",
+        "outline": "#CBE6EB",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#066A80,#0B8295)"
+      },
+      "shapes": {
+        "small": 8,
+        "medium": 16,
+        "large": 22,
+        "button": 16
+      },
+      "effects": {
+        "elevation": "0 6px 16px rgba(7,117,140,.10)",
+        "cardBorder": "1px solid #CBE6EB",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "neon-code",
+      "name": "Neon Code",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "IBM Plex Sans Arabic",
+        "googleFamily": "IBM Plex Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#39FF88",
+        "onPrimary": "#02130A",
+        "primaryContainer": "#0F3A24",
+        "secondary": "#22D3EE",
+        "background": "#050807",
+        "onBackground": "#DFFFEA",
+        "surface": "#0C130F",
+        "onSurface": "#DFFFEA",
+        "surfaceVariant": "#12201A",
+        "textPrimary": "#DFFFEA",
+        "textSecondary": "#7FA390",
+        "outline": "#1B3A2A",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#39FF88,#22D3EE)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 4,
+        "large": 6,
+        "button": 4
+      },
+      "effects": {
+        "elevation": "0 0 24px rgba(57,255,136,.16)",
+        "cardBorder": "1px solid #1B3A2A",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(57,255,136,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(57,255,136,.05) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#C2255C",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#FFD3E1",
+        "secondary": "#6D4AE0",
+        "background": "#FFF4F7",
+        "onBackground": "#3B1022",
+        "surface": "#FFFFFF",
+        "onSurface": "#3B1022",
+        "surfaceVariant": "#FFE3EB",
+        "textPrimary": "#3B1022",
+        "textSecondary": "#8A566B",
+        "outline": "#F7D0DD",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B81F55,#D9326F)"
+      },
+      "shapes": {
+        "small": 15,
+        "medium": 30,
+        "large": 42,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 28px rgba(194,37,92,.12)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "slate-mono",
+      "name": "Slate Mono",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#18181B",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E4E4E0",
+        "secondary": "#E04A12",
+        "background": "#F4F4F2",
+        "onBackground": "#111111",
+        "surface": "#FFFFFF",
+        "onSurface": "#111111",
+        "surfaceVariant": "#EAEAE6",
+        "textPrimary": "#111111",
+        "textSecondary": "#62625D",
+        "outline": "#DADAD5",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#18181B,#3F3F46)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #DADAD5",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(0,0,0,.10) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "violet-dusk",
+      "name": "Violet Dusk",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Changa",
+        "googleFamily": "Changa:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#C084FC",
+        "onPrimary": "#1A0B2E",
+        "primaryContainer": "#3B2260",
+        "secondary": "#F472B6",
+        "background": "#150B24",
+        "onBackground": "#F5ECFF",
+        "surface": "#1F1233",
+        "onSurface": "#F5ECFF",
+        "surfaceVariant": "#2B1A47",
+        "textPrimary": "#F5ECFF",
+        "textSecondary": "#B79AD9",
+        "outline": "#3A2459",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A855F7,#EC4899)"
+      },
+      "shapes": {
+        "small": 11,
+        "medium": 22,
+        "large": 31,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 14px 34px rgba(168,85,247,.25)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "desert-sand",
+      "name": "Desert Sand",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Amiri",
+        "googleFamily": "Amiri:wght@400;700"
+      },
+      "colors": {
+        "primary": "#A84A07",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5DDB5",
+        "secondary": "#0F766E",
+        "background": "#FBF4E6",
+        "onBackground": "#3B2610",
+        "surface": "#FFFBF2",
+        "onSurface": "#3B2610",
+        "surfaceVariant": "#F3E6CB",
+        "textPrimary": "#3B2610",
+        "textSecondary": "#7D5E3A",
+        "outline": "#E8D6B0",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A84A07,#A6691A)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "0 4px 0 #E8D6B0",
+        "cardBorder": "1px solid #E8D6B0",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "lime-pop",
+      "name": "Lime Pop",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Baloo Bhaijaan 2",
+        "googleFamily": "Baloo Bhaijaan 2:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#A3E635",
+        "onPrimary": "#111111",
+        "primaryContainer": "#D9F99D",
+        "secondary": "#E0155F",
+        "background": "#F6FBE8",
+        "onBackground": "#111111",
+        "surface": "#FFFFFF",
+        "onSurface": "#111111",
+        "surfaceVariant": "#E5F6B4",
+        "textPrimary": "#111111",
+        "textSecondary": "#47501F",
+        "outline": "#111111",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A3E635,#FDE047)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #111",
+        "cardBorder": "1.5px solid #111",
+        "buttonBorder": "2px solid #111",
+        "buttonShadow": "3px 3px 0 #111",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "crimson-noir",
+      "name": "Crimson Noir",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Rubik",
+        "googleFamily": "Rubik:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#E80D33",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#4A1220",
+        "secondary": "#FBBF24",
+        "background": "#0F0708",
+        "onBackground": "#FFE9EC",
+        "surface": "#1A0D0F",
+        "onSurface": "#FFE9EC",
+        "surfaceVariant": "#26121A",
+        "textPrimary": "#FFE9EC",
+        "textSecondary": "#C79AA3",
+        "outline": "#3A1C22",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#D81B45,#E51644)"
+      },
+      "shapes": {
+        "small": 7,
+        "medium": 14,
+        "large": 20,
+        "button": 14
+      },
+      "effects": {
+        "elevation": "0 10px 30px rgba(225,29,72,.22)",
+        "cardBorder": "1px solid #3A1C22",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "navy-orange",
+      "name": "Navy Orange",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Mada",
+        "googleFamily": "Mada:wght@400;500;600;700;900"
+      },
+      "colors": {
+        "primary": "#0F2A4A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D5E0F2",
+        "secondary": "#E8660C",
+        "background": "#F1F4F9",
+        "onBackground": "#0F2A4A",
+        "surface": "#FFFFFF",
+        "onSurface": "#0F2A4A",
+        "surfaceVariant": "#E1E8F3",
+        "textPrimary": "#0F2A4A",
+        "textSecondary": "#51668A",
+        "outline": "#D3DDEB",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#0F2A4A,#1F4E8C)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "0 8px 20px rgba(15,42,74,.10)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "cocoa-latte",
+      "name": "Cocoa Latte",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Harmattan",
+        "googleFamily": "Harmattan:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#D79A63",
+        "onPrimary": "#22130A",
+        "primaryContainer": "#4A3022",
+        "secondary": "#9BC4A8",
+        "background": "#1B120D",
+        "onBackground": "#F7EBDD",
+        "surface": "#261A13",
+        "onSurface": "#F7EBDD",
+        "surfaceVariant": "#33231A",
+        "textPrimary": "#F7EBDD",
+        "textSecondary": "#BFA48D",
+        "outline": "#44301F",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#C98B5A,#EBC39A)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 10px 24px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #44301F",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "aurora-glass",
+      "name": "Aurora Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#38BDF8",
+        "onPrimary": "#04121F",
+        "primaryContainer": "rgba(56,189,248,.22)",
+        "secondary": "#34D399",
+        "background": "#070B1A",
+        "onBackground": "#F4F8FF",
+        "surface": "rgba(255,255,255,.08)",
+        "onSurface": "#F4F8FF",
+        "surfaceVariant": "rgba(255,255,255,.14)",
+        "textPrimary": "#F4F8FF",
+        "textSecondary": "#A9B8D8",
+        "outline": "rgba(255,255,255,.18)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#38BDF8,#34D399)"
+      },
+      "shapes": {
+        "small": 13,
+        "medium": 26,
+        "large": 36,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 10px 30px rgba(0,0,0,.30)",
+        "cardBorder": "1px solid rgba(255,255,255,.18)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "18px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(56,189,248,.35),transparent),radial-gradient(380px 380px at 95% 40%,rgba(52,211,153,.28),transparent),radial-gradient(400px 400px at 20% 100%,rgba(168,85,247,.30),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "coral-soft",
+      "name": "Coral Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#A24B20",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5DDD1",
+        "secondary": "#187B4F",
+        "background": "#F9F3F0",
+        "onBackground": "#29180F",
+        "surface": "#FDFCFC",
+        "onSurface": "#29180F",
+        "surfaceVariant": "#F1E5DF",
+        "textPrimary": "#29180F",
+        "textSecondary": "#7C5F50",
+        "outline": "#E3D5CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A24B20,#8D701C)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(162,75,32,0.14)",
+        "cardBorder": "1px solid #E3D5CE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "mint-glass",
+      "name": "Mint Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Harmattan",
+        "googleFamily": "Harmattan:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FF2BB",
+        "onPrimary": "#061812",
+        "primaryContainer": "#235241",
+        "secondary": "#ED5ECD",
+        "background": "#0A1A14",
+        "onBackground": "#E5FAF2",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#E5FAF2",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#E5FAF2",
+        "textSecondary": "#99C2B3",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF2BB,#68EDF3)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(95,242,187,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(237,94,205,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "magenta-paper",
+      "name": "Magenta Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Amiri",
+        "googleFamily": "Amiri:wght@400;700"
+      },
+      "colors": {
+        "primary": "#A212AF",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F2D1F5",
+        "secondary": "#19810E",
+        "background": "#F9F0F9",
+        "onBackground": "#270F29",
+        "surface": "#FDFCFD",
+        "onSurface": "#270F29",
+        "surfaceVariant": "#F0DFF1",
+        "textPrimary": "#270F29",
+        "textSecondary": "#79507C",
+        "outline": "#E2CEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A212AF,#D91798)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #270F29",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "lime-bubble",
+      "name": "Lime Bubble",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Tajawal",
+        "googleFamily": "Tajawal:wght@400;500;700;800"
+      },
+      "colors": {
+        "primary": "#D3F25F",
+        "onPrimary": "#151806",
+        "primaryContainer": "#485223",
+        "secondary": "#B76CEF",
+        "background": "#171A0A",
+        "onBackground": "#F6FAE5",
+        "surface": "#252914",
+        "onSurface": "#F6FAE5",
+        "surfaceVariant": "#363D1F",
+        "textPrimary": "#F6FAE5",
+        "textSecondary": "#B9C299",
+        "outline": "#424927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#D3F25F,#9CF368)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "sky-line",
+      "name": "Sky Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "El Messiri",
+        "googleFamily": "El Messiri:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#2466A8",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1E3F5",
+        "secondary": "#A8245B",
+        "background": "#F0F5F9",
+        "onBackground": "#0F1C29",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1C29",
+        "surfaceVariant": "#DFE8F1",
+        "textPrimary": "#0F1C29",
+        "textSecondary": "#50667C",
+        "outline": "#CED9E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#2466A8,#2B38CA)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #2466A8",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(36,102,168,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "rose-edge",
+      "name": "Rose Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#B81E3E",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1D8",
+        "secondary": "#157F30",
+        "background": "#F9F0F2",
+        "onBackground": "#290F15",
+        "surface": "#FDFCFC",
+        "onSurface": "#290F15",
+        "surfaceVariant": "#F1DFE3",
+        "textPrimary": "#290F15",
+        "textSecondary": "#7C5059",
+        "outline": "#E3CED2",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B81E3E,#CE4622)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #E3CED2",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(184,30,62,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(184,30,62,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "emerald-block",
+      "name": "Emerald Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Zain",
+        "googleFamily": "Zain:wght@300;400;700;800"
+      },
+      "colors": {
+        "primary": "#5FF26B",
+        "onPrimary": "#061808",
+        "primaryContainer": "#235227",
+        "secondary": "#E45EED",
+        "background": "#0A1A0B",
+        "onBackground": "#E5FAE7",
+        "surface": "#142916",
+        "onSurface": "#E5FAE7",
+        "surfaceVariant": "#1F3D22",
+        "textPrimary": "#E5FAE7",
+        "textSecondary": "#99C29C",
+        "outline": "#E5FAE7",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF26B,#68F3AE)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #E5FAE7",
+        "cardBorder": "2px solid #E5FAE7",
+        "buttonBorder": "2px solid #E5FAE7",
+        "buttonShadow": "3px 3px 0 #E5FAE7",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "violet-soft",
+      "name": "Violet Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#540FC7",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#DED1F5",
+        "secondary": "#367B09",
+        "background": "#F4F0F9",
+        "onBackground": "#190F29",
+        "surface": "#FCFCFD",
+        "onSurface": "#190F29",
+        "surfaceVariant": "#E6DFF1",
+        "textPrimary": "#190F29",
+        "textSecondary": "#60507C",
+        "outline": "#D6CEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#540FC7,#B811E4)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(84,15,199,0.14)",
+        "cardBorder": "1px solid #D6CEE3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "amber-glass",
+      "name": "Amber Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Changa",
+        "googleFamily": "Changa:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F2C15F",
+        "onPrimary": "#181206",
+        "primaryContainer": "#524323",
+        "secondary": "#5EEDB7",
+        "background": "#1A150A",
+        "onBackground": "#FAF3E5",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#FAF3E5",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#FAF3E5",
+        "textSecondary": "#C2B499",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F2C15F,#E7F368)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(242,193,95,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(94,237,183,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "aqua-paper",
+      "name": "Aqua Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Markazi Text",
+        "googleFamily": "Markazi Text:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#157571",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5F4",
+        "secondary": "#AD1F84",
+        "background": "#F0F9F9",
+        "onBackground": "#0F2928",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F2928",
+        "surfaceVariant": "#DFF1F0",
+        "textPrimary": "#0F2928",
+        "textSecondary": "#4A7371",
+        "outline": "#CEE3E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#157571,#1F7BB2)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #0F2928",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "fuchsia-bubble",
+      "name": "Fuchsia Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Reem Kufi",
+        "googleFamily": "Reem Kufi:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#B0178A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1EC",
+        "secondary": "#147E10",
+        "background": "#F9F0F7",
+        "onBackground": "#290F22",
+        "surface": "#FDFCFD",
+        "onSurface": "#290F22",
+        "surfaceVariant": "#F1DFED",
+        "textPrimary": "#290F22",
+        "textSecondary": "#7C5071",
+        "outline": "#E3CEDE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B0178A,#D91C5B)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(176,23,138,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "pear-line",
+      "name": "Pear Line",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Readex Pro",
+        "googleFamily": "Readex Pro:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#A2F25F",
+        "onPrimary": "#0F1806",
+        "primaryContainer": "#395223",
+        "secondary": "#BE68EE",
+        "background": "#111A0A",
+        "onBackground": "#EFFAE5",
+        "surface": "#1E2914",
+        "onSurface": "#EFFAE5",
+        "surfaceVariant": "#2D3D1F",
+        "textPrimary": "#EFFAE5",
+        "textSecondary": "#ACC299",
+        "outline": "#374927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A2F25F,#6EF368)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #A2F25F",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(162,242,95,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "indigo-edge",
+      "name": "Indigo Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Rubik",
+        "googleFamily": "Rubik:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#2A3FAC",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1D7F5",
+        "secondary": "#5A771D",
+        "background": "#F0F2F9",
+        "onBackground": "#0F1429",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1429",
+        "surfaceVariant": "#DFE2F1",
+        "textPrimary": "#0F1429",
+        "textSecondary": "#50577C",
+        "outline": "#CED2E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#2A3FAC,#5530C5)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #CED2E3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(42,63,172,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(42,63,172,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "ruby-block",
+      "name": "Ruby Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Sans Arabic",
+        "googleFamily": "Noto Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F37A68",
+        "onPrimary": "#180806",
+        "primaryContainer": "#522923",
+        "secondary": "#5EED8D",
+        "background": "#1A0C0A",
+        "onBackground": "#FAE8E5",
+        "surface": "#291714",
+        "onSurface": "#FAE8E5",
+        "surfaceVariant": "#3D231F",
+        "textPrimary": "#FAE8E5",
+        "textSecondary": "#C29E99",
+        "outline": "#FAE8E5",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F37A68,#F3B368)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #FAE8E5",
+        "cardBorder": "2px solid #FAE8E5",
+        "buttonBorder": "2px solid #FAE8E5",
+        "buttonShadow": "3px 3px 0 #FAE8E5",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "forest-soft",
+      "name": "Forest Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Kufam",
+        "googleFamily": "Kufam:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#11783C",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5E0",
+        "secondary": "#B319B2",
+        "background": "#F0F9F4",
+        "onBackground": "#0F291A",
+        "surface": "#FCFDFC",
+        "onSurface": "#0F291A",
+        "surfaceVariant": "#DFF1E7",
+        "textPrimary": "#0F291A",
+        "textSecondary": "#4A735B",
+        "outline": "#CEE3D7",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#11783C,#12816F)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(17,120,60,0.14)",
+        "cardBorder": "1px solid #CEE3D7",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "amethyst-glass",
+      "name": "Amethyst Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "IBM Plex Sans Arabic",
+        "googleFamily": "IBM Plex Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#9013C3",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#EBD1F5",
+        "secondary": "#317D0C",
+        "background": "#F7F0F9",
+        "onBackground": "#210F29",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#210F29",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#210F29",
+        "textSecondary": "#6F507C",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#9013C3,#D115B9)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(144,19,195,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(144,19,195,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(49,125,12,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "citrine-paper",
+      "name": "Citrine Paper",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Naskh Arabic",
+        "googleFamily": "Noto Naskh Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F2F25F",
+        "onPrimary": "#181806",
+        "primaryContainer": "#525223",
+        "secondary": "#A47AF0",
+        "background": "#1A1A0A",
+        "onBackground": "#FAFAE5",
+        "surface": "#292914",
+        "onSurface": "#FAFAE5",
+        "surfaceVariant": "#3D3D1F",
+        "textPrimary": "#FAFAE5",
+        "textSecondary": "#C2C299",
+        "outline": "#494927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F2F25F,#B9F368)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #FAFAE5",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "cyan-bubble",
+      "name": "Cyan Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Vazirmatn",
+        "googleFamily": "Vazirmatn:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#1D6E90",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1EAF5",
+        "secondary": "#A92379",
+        "background": "#F0F7F9",
+        "onBackground": "#0F2129",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F2129",
+        "surfaceVariant": "#DFECF1",
+        "textPrimary": "#0F2129",
+        "textSecondary": "#4E6C79",
+        "outline": "#CEDDE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#1D6E90,#2A58CB)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(29,110,144,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "pink-line",
+      "name": "Pink Line",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Cairo",
+        "googleFamily": "Cairo:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#F36DA4",
+        "onPrimary": "#18060E",
+        "primaryContainer": "#522337",
+        "secondary": "#5EED63",
+        "background": "#1A0A10",
+        "onBackground": "#FAE5EE",
+        "surface": "#29141D",
+        "onSurface": "#FAE5EE",
+        "surfaceVariant": "#3D1F2B",
+        "textPrimary": "#FAE5EE",
+        "textSecondary": "#C299AA",
+        "outline": "#492735",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F36DA4,#F36868)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #F36DA4",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(243,109,164,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "jade-edge",
+      "name": "Jade Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#1B7C0E",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D5F5D1",
+        "secondary": "#8814B8",
+        "background": "#F1F9F0",
+        "onBackground": "#13290F",
+        "surface": "#FCFDFC",
+        "onSurface": "#13290F",
+        "surfaceVariant": "#E1F1DF",
+        "textPrimary": "#13290F",
+        "textSecondary": "#4F734A",
+        "outline": "#D1E3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#1B7C0E,#0F8532)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #D1E3CE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(27,124,14,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(27,124,14,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "navy-block",
+      "name": "Navy Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Harmattan",
+        "googleFamily": "Harmattan:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#2D0EC8",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D7D1F5",
+        "secondary": "#4C7708",
+        "background": "#F2F0F9",
+        "onBackground": "#140F29",
+        "surface": "#FCFCFD",
+        "onSurface": "#140F29",
+        "surfaceVariant": "#E2DFF1",
+        "textPrimary": "#140F29",
+        "textSecondary": "#57507C",
+        "outline": "#140F29",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#2D0EC8,#8D10E5)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #140F29",
+        "cardBorder": "2px solid #140F29",
+        "buttonBorder": "2px solid #140F29",
+        "buttonShadow": "3px 3px 0 #140F29",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "tangerine-soft",
+      "name": "Tangerine Soft",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Alexandria",
+        "googleFamily": "Alexandria:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F2A35F",
+        "onPrimary": "#180F06",
+        "primaryContainer": "#523923",
+        "secondary": "#5EED97",
+        "background": "#1A110A",
+        "onBackground": "#FAEFE5",
+        "surface": "#291E14",
+        "onSurface": "#FAEFE5",
+        "surfaceVariant": "#3D2D1F",
+        "textPrimary": "#FAEFE5",
+        "textSecondary": "#C2AC99",
+        "outline": "#493727",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F2A35F,#F3E268)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #493727",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "seafoam-glass",
+      "name": "Seafoam Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Tajawal",
+        "googleFamily": "Tajawal:wght@400;500;700;800"
+      },
+      "colors": {
+        "primary": "#157A61",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5EC",
+        "secondary": "#AE1EA4",
+        "background": "#F0F9F7",
+        "onBackground": "#0F2922",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#0F2922",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#0F2922",
+        "textSecondary": "#4A7369",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#157A61,#197F94)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(21,122,97,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(21,122,97,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(174,30,164,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "berry-paper",
+      "name": "Berry Paper",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Amiri",
+        "googleFamily": "Amiri:wght@400;700"
+      },
+      "colors": {
+        "primary": "#F263EC",
+        "onPrimary": "#180618",
+        "primaryContainer": "#522350",
+        "secondary": "#83ED5E",
+        "background": "#1A0A19",
+        "onBackground": "#FAE5F9",
+        "surface": "#291428",
+        "onSurface": "#FAE5F9",
+        "surfaceVariant": "#3D1F3B",
+        "textPrimary": "#FAE5F9",
+        "textSecondary": "#C299C0",
+        "outline": "#492747",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F263EC,#F368B3)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #FAE5F9",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "pistachio-bubble",
+      "name": "Pistachio Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#51760A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E9F5D1",
+        "secondary": "#580FBD",
+        "background": "#F6F9F0",
+        "onBackground": "#20290F",
+        "surface": "#FDFDFC",
+        "onSurface": "#20290F",
+        "surfaceVariant": "#EBF1DF",
+        "textPrimary": "#20290F",
+        "textSecondary": "#627048",
+        "outline": "#DCE3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#51760A,#29840B)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(81,118,10,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "cobalt-line",
+      "name": "Cobalt Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Zain",
+        "googleFamily": "Zain:wght@300;400;700;800"
+      },
+      "colors": {
+        "primary": "#295AAE",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1DEF5",
+        "secondary": "#6B741B",
+        "background": "#F0F4F9",
+        "onBackground": "#0F1929",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1929",
+        "surfaceVariant": "#DFE6F1",
+        "textPrimary": "#0F1929",
+        "textSecondary": "#50607C",
+        "outline": "#CED6E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#295AAE,#352FC6)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #295AAE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(41,90,174,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "wine-edge",
+      "name": "Wine Edge",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#F4717C",
+        "onPrimary": "#180608",
+        "primaryContainer": "#522327",
+        "secondary": "#5EED6D",
+        "background": "#1A0A0B",
+        "onBackground": "#FAE5E7",
+        "surface": "#291416",
+        "onSurface": "#FAE5E7",
+        "surfaceVariant": "#3D1F22",
+        "textPrimary": "#FAE5E7",
+        "textSecondary": "#C2999C",
+        "outline": "#49272A",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F4717C,#F39768)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #49272A",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(244,113,124,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(244,113,124,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "clover-block",
+      "name": "Clover Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Changa",
+        "googleFamily": "Changa:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#117927",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5D8",
+        "secondary": "#9118B4",
+        "background": "#F0F9F2",
+        "onBackground": "#0F2915",
+        "surface": "#FCFDFC",
+        "onSurface": "#0F2915",
+        "surfaceVariant": "#DFF1E3",
+        "textPrimary": "#0F2915",
+        "textSecondary": "#4A7352",
+        "outline": "#0F2915",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#117927,#12875B)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #0F2915",
+        "cardBorder": "2px solid #0F2915",
+        "buttonBorder": "2px solid #0F2915",
+        "buttonShadow": "3px 3px 0 #0F2915",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "lilac-soft",
+      "name": "Lilac Soft",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Baloo Bhaijaan 2",
+        "googleFamily": "Baloo Bhaijaan 2:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#B87BF4",
+        "onPrimary": "#0F0618",
+        "primaryContainer": "#3B2352",
+        "secondary": "#ACED5E",
+        "background": "#120A1A",
+        "onBackground": "#F0E5FA",
+        "surface": "#1F1429",
+        "onSurface": "#F0E5FA",
+        "surfaceVariant": "#2E1F3D",
+        "textPrimary": "#F0E5FA",
+        "textSecondary": "#AE99C2",
+        "outline": "#382749",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B87BF4,#E868F3)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #382749",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "apricot-glass",
+      "name": "Apricot Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Reem Kufi",
+        "googleFamily": "Reem Kufi:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#7A681F",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5EED1",
+        "secondary": "#3929A3",
+        "background": "#F9F8F0",
+        "onBackground": "#29240F",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#29240F",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#29240F",
+        "textSecondary": "#736B4A",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#7A681F,#6A7E20)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(122,104,31,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(122,104,31,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(57,41,163,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "glacier-paper",
+      "name": "Glacier Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Markazi Text",
+        "googleFamily": "Markazi Text:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#18737B",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F2F5",
+        "secondary": "#AA2298",
+        "background": "#F0F9F9",
+        "onBackground": "#0F2629",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F2629",
+        "surfaceVariant": "#DFF0F1",
+        "textPrimary": "#0F2629",
+        "textSecondary": "#4A6F73",
+        "outline": "#CEE2E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#18737B,#2877C8)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #0F2629",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "blush-bubble",
+      "name": "Blush Bubble",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Rubik",
+        "googleFamily": "Rubik:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F368BE",
+        "onPrimary": "#180612",
+        "primaryContainer": "#522340",
+        "secondary": "#79ED5E",
+        "background": "#1A0A14",
+        "onBackground": "#FAE5F2",
+        "surface": "#291421",
+        "onSurface": "#FAE5F2",
+        "surfaceVariant": "#3D1F31",
+        "textPrimary": "#FAE5F2",
+        "textSecondary": "#C299B2",
+        "outline": "#49273C",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F368BE,#F36884)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "basil-line",
+      "name": "Basil Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Sans Arabic",
+        "googleFamily": "Noto Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#30780D",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#DDF5D1",
+        "secondary": "#6413B9",
+        "background": "#F3F9F0",
+        "onBackground": "#18290F",
+        "surface": "#FCFDFC",
+        "onSurface": "#18290F",
+        "surfaceVariant": "#E5F1DF",
+        "textPrimary": "#18290F",
+        "textSecondary": "#57734A",
+        "outline": "#D5E3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#30780D,#0E8619)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #30780D",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(48,120,13,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "twilight-edge",
+      "name": "Twilight Edge",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Kufam",
+        "googleFamily": "Kufam:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#8489F5",
+        "onPrimary": "#060718",
+        "primaryContainer": "#232552",
+        "secondary": "#D6ED5E",
+        "background": "#0A0A1A",
+        "onBackground": "#E5E6FA",
+        "surface": "#141529",
+        "onSurface": "#E5E6FA",
+        "surfaceVariant": "#1F203D",
+        "textPrimary": "#E5E6FA",
+        "textSecondary": "#999BC2",
+        "outline": "#272949",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#8489F5,#9D68F3)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #272949",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(132,137,245,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(132,137,245,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "terracotta-block",
+      "name": "Terracotta Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "IBM Plex Sans Arabic",
+        "googleFamily": "IBM Plex Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#A44423",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5DAD1",
+        "secondary": "#1B7E2C",
+        "background": "#F9F3F0",
+        "onBackground": "#29160F",
+        "surface": "#FDFCFC",
+        "onSurface": "#29160F",
+        "surfaceVariant": "#F1E4DF",
+        "textPrimary": "#29160F",
+        "textSecondary": "#7C5B50",
+        "outline": "#29160F",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A44423,#977020)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #29160F",
+        "cardBorder": "2px solid #29160F",
+        "buttonBorder": "2px solid #29160F",
+        "buttonShadow": "3px 3px 0 #29160F",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "teal-soft",
+      "name": "Teal Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Mada",
+        "googleFamily": "Mada:wght@400;500;600;700;900"
+      },
+      "colors": {
+        "primary": "#147B4C",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5E5",
+        "secondary": "#991DAF",
+        "background": "#F0F9F5",
+        "onBackground": "#0F291D",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F291D",
+        "surfaceVariant": "#DFF1E9",
+        "textPrimary": "#0F291D",
+        "textSecondary": "#4A7360",
+        "outline": "#CEE3DA",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#147B4C,#158480)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(20,123,76,0.14)",
+        "cardBorder": "1px solid #CEE3DA",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "mulberry-glass",
+      "name": "Mulberry Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Vazirmatn",
+        "googleFamily": "Vazirmatn:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#DD6DF3",
+        "onPrimary": "#160618",
+        "primaryContainer": "#4B2352",
+        "secondary": "#A3ED5E",
+        "background": "#170A1A",
+        "onBackground": "#F7E5FA",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#F7E5FA",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#F7E5FA",
+        "textSecondary": "#BB99C2",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#DD6DF3,#F368CF)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(221,109,243,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(163,237,94,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "moss-paper",
+      "name": "Moss Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Naskh Arabic",
+        "googleFamily": "Noto Naskh Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#647209",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F0F5D1",
+        "secondary": "#310EBE",
+        "background": "#F8F9F0",
+        "onBackground": "#25290F",
+        "surface": "#FDFDFC",
+        "onSurface": "#25290F",
+        "surfaceVariant": "#EFF1DF",
+        "textPrimary": "#25290F",
+        "textSecondary": "#6B7048",
+        "outline": "#E1E3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#647209,#42850A)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #25290F",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "azure-bubble",
+      "name": "Azure Bubble",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FB4F2",
+        "onPrimary": "#061118",
+        "primaryContainer": "#233E52",
+        "secondary": "#EDDB5E",
+        "background": "#0A131A",
+        "onBackground": "#E5F1FA",
+        "surface": "#142029",
+        "onSurface": "#E5F1FA",
+        "surfaceVariant": "#1F303D",
+        "textPrimary": "#E5F1FA",
+        "textSecondary": "#99B1C2",
+        "outline": "#273B49",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FB4F2,#687EF3)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "flamingo-line",
+      "name": "Flamingo Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Harmattan",
+        "googleFamily": "Harmattan:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#B6204B",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1DB",
+        "secondary": "#237E16",
+        "background": "#F9F0F3",
+        "onBackground": "#290F17",
+        "surface": "#FDFCFC",
+        "onSurface": "#290F17",
+        "surfaceVariant": "#F1DFE4",
+        "textPrimary": "#290F17",
+        "textSecondary": "#7C505C",
+        "outline": "#E3CED4",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B6204B,#D03B25)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #B6204B",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(182,32,75,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "olive-edge",
+      "name": "Olive Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Alexandria",
+        "googleFamily": "Alexandria:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#107A10",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5D1",
+        "secondary": "#6F17B5",
+        "background": "#F0F9F0",
+        "onBackground": "#0F2910",
+        "surface": "#FCFDFC",
+        "onSurface": "#0F2910",
+        "surfaceVariant": "#DFF1DF",
+        "textPrimary": "#0F2910",
+        "textSecondary": "#4A734A",
+        "outline": "#CEE3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#107A10,#128743)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #CEE3CE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(16,122,16,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(16,122,16,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "orchid-block",
+      "name": "Orchid Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Tajawal",
+        "googleFamily": "Tajawal:wght@400;500;700;800"
+      },
+      "colors": {
+        "primary": "#A280F5",
+        "onPrimary": "#0C0618",
+        "primaryContainer": "#312352",
+        "secondary": "#CCED5E",
+        "background": "#0F0A1A",
+        "onBackground": "#EBE5FA",
+        "surface": "#1A1429",
+        "onSurface": "#EBE5FA",
+        "surfaceVariant": "#281F3D",
+        "textPrimary": "#EBE5FA",
+        "textSecondary": "#A599C2",
+        "outline": "#EBE5FA",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A280F5,#CB68F3)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #EBE5FA",
+        "cardBorder": "2px solid #EBE5FA",
+        "buttonBorder": "2px solid #EBE5FA",
+        "buttonShadow": "3px 3px 0 #EBE5FA",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "honey-soft",
+      "name": "Honey Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "El Messiri",
+        "googleFamily": "El Messiri:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#875D21",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5E6D1",
+        "secondary": "#2834A4",
+        "background": "#F9F6F0",
+        "onBackground": "#291E0F",
+        "surface": "#FDFDFC",
+        "onSurface": "#291E0F",
+        "surfaceVariant": "#F1EADF",
+        "textPrimary": "#291E0F",
+        "textSecondary": "#79674E",
+        "outline": "#E3DBCE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#875D21,#77771D)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(135,93,33,0.14)",
+        "cardBorder": "1px solid #E3DBCE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "lagoon-glass",
+      "name": "Lagoon Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FF2E0",
+        "onPrimary": "#061816",
+        "primaryContainer": "#23524D",
+        "secondary": "#E15EED",
+        "background": "#0A1A18",
+        "onBackground": "#E5FAF8",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#E5FAF8",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#E5FAF8",
+        "textSecondary": "#99C2BD",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF2E0,#68CAF3)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(95,242,224,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(225,94,237,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "raspberry-paper",
+      "name": "Raspberry Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Amiri",
+        "googleFamily": "Amiri:wght@400;700"
+      },
+      "colors": {
+        "primary": "#AE1994",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1EF",
+        "secondary": "#3E7D12",
+        "background": "#F9F0F8",
+        "onBackground": "#290F24",
+        "surface": "#FDFCFD",
+        "onSurface": "#290F24",
+        "surfaceVariant": "#F1DFEE",
+        "textPrimary": "#290F24",
+        "textSecondary": "#7C5075",
+        "outline": "#E3CEE0",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#AE1994,#D61F6A)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #290F24",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "matcha-bubble",
+      "name": "Matcha Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#46790C",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E4F5D1",
+        "secondary": "#3F12BA",
+        "background": "#F5F9F0",
+        "onBackground": "#1D290F",
+        "surface": "#FDFDFC",
+        "onSurface": "#1D290F",
+        "surfaceVariant": "#E9F1DF",
+        "textPrimary": "#1D290F",
+        "textSecondary": "#5D7048",
+        "outline": "#DAE3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#46790C,#1C870D)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(70,121,12,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "ink-line",
+      "name": "Ink Line",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Changa",
+        "googleFamily": "Changa:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#7695F4",
+        "onPrimary": "#060B18",
+        "primaryContainer": "#232F52",
+        "secondary": "#EDE55E",
+        "background": "#0A0E1A",
+        "onBackground": "#E5EAFA",
+        "surface": "#141929",
+        "onSurface": "#E5EAFA",
+        "surfaceVariant": "#1F263D",
+        "textPrimary": "#E5EAFA",
+        "textSecondary": "#99A3C2",
+        "outline": "#272F49",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#7695F4,#8068F3)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #7695F4",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(118,149,244,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "cherry-edge",
+      "name": "Cherry Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Baloo Bhaijaan 2",
+        "googleFamily": "Baloo Bhaijaan 2:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#B22B24",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D2D1",
+        "secondary": "#1F7F1A",
+        "background": "#F9F1F0",
+        "onBackground": "#29110F",
+        "surface": "#FDFCFC",
+        "onSurface": "#29110F",
+        "surfaceVariant": "#F1E0DF",
+        "textPrimary": "#29110F",
+        "textSecondary": "#7C5250",
+        "outline": "#E3CFCE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B22B24,#AE6424)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #E3CFCE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(178,43,36,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(178,43,36,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "sage-block",
+      "name": "Sage Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Reem Kufi",
+        "googleFamily": "Reem Kufi:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FF291",
+        "onPrimary": "#06180C",
+        "primaryContainer": "#235233",
+        "secondary": "#BB68EE",
+        "background": "#0A1A0F",
+        "onBackground": "#E5FAEC",
+        "surface": "#14291B",
+        "onSurface": "#E5FAEC",
+        "surfaceVariant": "#1F3D29",
+        "textPrimary": "#E5FAEC",
+        "textSecondary": "#99C2A7",
+        "outline": "#E5FAEC",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF291,#68F3D1)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #E5FAEC",
+        "cardBorder": "2px solid #E5FAEC",
+        "buttonBorder": "2px solid #E5FAEC",
+        "buttonShadow": "3px 3px 0 #E5FAEC",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "plum-soft",
+      "name": "Plum Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Readex Pro",
+        "googleFamily": "Readex Pro:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#8215C1",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E8D1F5",
+        "secondary": "#58770D",
+        "background": "#F6F0F9",
+        "onBackground": "#1F0F29",
+        "surface": "#FDFCFD",
+        "onSurface": "#1F0F29",
+        "surfaceVariant": "#EADFF1",
+        "textPrimary": "#1F0F29",
+        "textSecondary": "#6C507C",
+        "outline": "#DCCEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#8215C1,#CF17C6)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(130,21,193,0.14)",
+        "cardBorder": "1px solid #DCCEE3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "lemon-glass",
+      "name": "Lemon Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Rubik",
+        "googleFamily": "Rubik:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#776F08",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5F2D1",
+        "secondary": "#0D12BF",
+        "background": "#F9F9F0",
+        "onBackground": "#29270F",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#29270F",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#29270F",
+        "textSecondary": "#706D48",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#776F08,#588109)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(119,111,8,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(119,111,8,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(13,18,191,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "turquoise-paper",
+      "name": "Turquoise Paper",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Markazi Text",
+        "googleFamily": "Markazi Text:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FD2F2",
+        "onPrimary": "#061518",
+        "primaryContainer": "#234852",
+        "secondary": "#EDBB5E",
+        "background": "#0A161A",
+        "onBackground": "#E5F6FA",
+        "surface": "#142529",
+        "onSurface": "#E5F6FA",
+        "surfaceVariant": "#1F363D",
+        "textPrimary": "#E5F6FA",
+        "textSecondary": "#99B9C2",
+        "outline": "#274249",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FD2F2,#689BF3)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #E5F6FA",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "bubblegum-bubble",
+      "name": "Bubblegum Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Kufam",
+        "googleFamily": "Kufam:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#B31E68",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1E3",
+        "secondary": "#397E15",
+        "background": "#F9F0F5",
+        "onBackground": "#290F1C",
+        "surface": "#FDFCFC",
+        "onSurface": "#290F1C",
+        "surfaceVariant": "#F1DFE8",
+        "textPrimary": "#290F1C",
+        "textSecondary": "#7C5066",
+        "outline": "#E3CED9",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B31E68,#D12331)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(179,30,104,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "evergreen-line",
+      "name": "Evergreen Line",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "IBM Plex Sans Arabic",
+        "googleFamily": "IBM Plex Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#7CF25F",
+        "onPrimary": "#0A1806",
+        "primaryContainer": "#2D5223",
+        "secondary": "#9E75F0",
+        "background": "#0D1A0A",
+        "onBackground": "#E9FAE5",
+        "surface": "#182914",
+        "onSurface": "#E9FAE5",
+        "surfaceVariant": "#253D1F",
+        "textPrimary": "#E9FAE5",
+        "textSecondary": "#A1C299",
+        "outline": "#2E4927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#7CF25F,#68F386)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #7CF25F",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(124,242,95,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "iris-edge",
+      "name": "Iris Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Mada",
+        "googleFamily": "Mada:wght@400;500;600;700;900"
+      },
+      "colors": {
+        "primary": "#2110C6",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D4D1F5",
+        "secondary": "#707109",
+        "background": "#F1F0F9",
+        "onBackground": "#120F29",
+        "surface": "#FCFCFD",
+        "onSurface": "#120F29",
+        "surfaceVariant": "#E1DFF1",
+        "textPrimary": "#120F29",
+        "textSecondary": "#54507C",
+        "outline": "#D0CEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#2110C6,#7C12E2)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #D0CEE3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(33,16,198,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(33,16,198,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "paprika-block",
+      "name": "Paprika Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Vazirmatn",
+        "googleFamily": "Vazirmatn:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#995124",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5DFD1",
+        "secondary": "#274FA5",
+        "background": "#F9F4F0",
+        "onBackground": "#29190F",
+        "surface": "#FDFCFC",
+        "onSurface": "#29190F",
+        "surfaceVariant": "#F1E6DF",
+        "textPrimary": "#29190F",
+        "textSecondary": "#7C6150",
+        "outline": "#29190F",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#995124,#887320)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #29190F",
+        "cardBorder": "2px solid #29190F",
+        "buttonBorder": "2px solid #29190F",
+        "buttonShadow": "3px 3px 0 #29190F",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "eucalyptus-soft",
+      "name": "Eucalyptus Soft",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Cairo",
+        "googleFamily": "Cairo:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#5FF2C2",
+        "onPrimary": "#061812",
+        "primaryContainer": "#235243",
+        "secondary": "#C363EE",
+        "background": "#0A1A15",
+        "onBackground": "#E5FAF3",
+        "surface": "#142922",
+        "onSurface": "#E5FAF3",
+        "surfaceVariant": "#1F3D33",
+        "textPrimary": "#E5FAF3",
+        "textSecondary": "#99C2B5",
+        "outline": "#27493E",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF2C2,#68E6F3)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #27493E",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "cyclamen-glass",
+      "name": "Cyclamen Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#A617AB",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F4D1F5",
+        "secondary": "#537911",
+        "background": "#F9F0F9",
+        "onBackground": "#280F29",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#280F29",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#280F29",
+        "textSecondary": "#7B507C",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#A617AB,#D71D90)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(166,23,171,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(166,23,171,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(83,121,17,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "fern-paper",
+      "name": "Fern Paper",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Naskh Arabic",
+        "googleFamily": "Noto Naskh Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#CCF25F",
+        "onPrimary": "#141806",
+        "primaryContainer": "#465223",
+        "secondary": "#8883F1",
+        "background": "#161A0A",
+        "onBackground": "#F5FAE5",
+        "surface": "#242914",
+        "onSurface": "#F5FAE5",
+        "surfaceVariant": "#353D1F",
+        "textPrimary": "#F5FAE5",
+        "textSecondary": "#B7C299",
+        "outline": "#404927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#CCF25F,#95F368)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #F5FAE5",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "denim-bubble",
+      "name": "Denim Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Alexandria",
+        "googleFamily": "Alexandria:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#2A62A7",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1E1F5",
+        "secondary": "#876A22",
+        "background": "#F0F4F9",
+        "onBackground": "#0F1B29",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1B29",
+        "surfaceVariant": "#DFE7F1",
+        "textPrimary": "#0F1B29",
+        "textSecondary": "#50647C",
+        "outline": "#CED8E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#2A62A7,#3136C4)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(42,98,167,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "rosewood-line",
+      "name": "Rosewood Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Tajawal",
+        "googleFamily": "Tajawal:wght@400;500;700;800"
+      },
+      "colors": {
+        "primary": "#B3233A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1D7",
+        "secondary": "#347B18",
+        "background": "#F9F0F2",
+        "onBackground": "#290F13",
+        "surface": "#FDFCFC",
+        "onSurface": "#290F13",
+        "surfaceVariant": "#F1DFE2",
+        "textPrimary": "#290F13",
+        "textSecondary": "#7C5057",
+        "outline": "#E3CED1",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#B3233A,#C85128)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #B3233A",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(179,35,58,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "emerald-edge",
+      "name": "Emerald Edge",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "El Messiri",
+        "googleFamily": "El Messiri:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5FF272",
+        "onPrimary": "#061809",
+        "primaryContainer": "#235229",
+        "secondary": "#A371EF",
+        "background": "#0A1A0C",
+        "onBackground": "#E5FAE8",
+        "surface": "#142917",
+        "onSurface": "#E5FAE8",
+        "surfaceVariant": "#1F3D23",
+        "textPrimary": "#E5FAE8",
+        "textSecondary": "#99C29E",
+        "outline": "#27492C",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5FF272,#68F3B4)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #27492C",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(95,242,114,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(95,242,114,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "wisteria-block",
+      "name": "Wisteria Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#5E14C2",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E0D1F5",
+        "secondary": "#6C730C",
+        "background": "#F4F0F9",
+        "onBackground": "#1A0F29",
+        "surface": "#FCFCFD",
+        "onSurface": "#1A0F29",
+        "surfaceVariant": "#E7DFF1",
+        "textPrimary": "#1A0F29",
+        "textSecondary": "#63507C",
+        "outline": "#1A0F29",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#5E14C2,#BE17DE)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #1A0F29",
+        "cardBorder": "2px solid #1A0F29",
+        "buttonBorder": "2px solid #1A0F29",
+        "buttonShadow": "3px 3px 0 #1A0F29",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "saffron-soft",
+      "name": "Saffron Soft",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Zain",
+        "googleFamily": "Zain:wght@300;400;700;800"
+      },
+      "colors": {
+        "primary": "#F2C85F",
+        "onPrimary": "#181306",
+        "primaryContainer": "#524523",
+        "secondary": "#6386EE",
+        "background": "#1A150A",
+        "onBackground": "#FAF4E5",
+        "surface": "#292314",
+        "onSurface": "#FAF4E5",
+        "surfaceVariant": "#3D341F",
+        "textPrimary": "#FAF4E5",
+        "textSecondary": "#C2B699",
+        "outline": "#493F27",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F2C85F,#E0F368)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid #493F27",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "cove-glass",
+      "name": "Cove Glass",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#197576",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5F5",
+        "secondary": "#A85C24",
+        "background": "#F0F9F9",
+        "onBackground": "#0F2829",
+        "surface": "rgba(255,255,255,.70)",
+        "onSurface": "#0F2829",
+        "surfaceVariant": "rgba(255,255,255,.88)",
+        "textPrimary": "#0F2829",
+        "textSecondary": "#4A7373",
+        "outline": "rgba(255,255,255,.9)",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#197576,#277BB9)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(25,117,118,0.14)",
+        "cardBorder": "1px solid rgba(255,255,255,.9)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(25,117,118,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(168,92,36,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "peony-paper",
+      "name": "Peony Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Amiri",
+        "googleFamily": "Amiri:wght@400;700"
+      },
+      "colors": {
+        "primary": "#AF1D83",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5D1EA",
+        "secondary": "#4E7B14",
+        "background": "#F9F0F7",
+        "onBackground": "#290F21",
+        "surface": "#FDFCFD",
+        "onSurface": "#290F21",
+        "surfaceVariant": "#F1DFEC",
+        "textPrimary": "#290F21",
+        "textSecondary": "#7C506F",
+        "outline": "#E3CEDD",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#AF1D83,#D32254)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #290F21",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "forest-bubble",
+      "name": "Forest Bubble",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Baloo Bhaijaan 2",
+        "googleFamily": "Baloo Bhaijaan 2:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#9BF25F",
+        "onPrimary": "#0E1806",
+        "primaryContainer": "#365223",
+        "secondary": "#8B7EF1",
+        "background": "#101A0A",
+        "onBackground": "#EEFAE5",
+        "surface": "#1D2914",
+        "onSurface": "#EEFAE5",
+        "surfaceVariant": "#2B3D1F",
+        "textPrimary": "#EEFAE5",
+        "textSecondary": "#AAC299",
+        "outline": "#354927",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#9BF25F,#68F369)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "nightfall-line",
+      "name": "Nightfall Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Reem Kufi",
+        "googleFamily": "Reem Kufi:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#0F24C7",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1D5F5",
+        "secondary": "#856A0A",
+        "background": "#F0F1F9",
+        "onBackground": "#0F1229",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1229",
+        "surfaceVariant": "#DFE1F1",
+        "textPrimary": "#0F1229",
+        "textSecondary": "#50557C",
+        "outline": "#CED1E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#0F24C7,#5011E4)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #0F24C7",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(15,36,199,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "brick-edge",
+      "name": "Brick Edge",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Readex Pro",
+        "googleFamily": "Readex Pro:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F27C63",
+        "onPrimary": "#180906",
+        "primaryContainer": "#522B23",
+        "secondary": "#5EACED",
+        "background": "#1A0D0A",
+        "onBackground": "#FAE9E5",
+        "surface": "#291814",
+        "onSurface": "#FAE9E5",
+        "surfaceVariant": "#3D241F",
+        "textPrimary": "#FAE9E5",
+        "textSecondary": "#C2A099",
+        "outline": "#492D27",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F27C63,#F3BA68)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #492D27",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(242,124,99,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(242,124,99,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "jade-block",
+      "name": "Jade Block",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Rubik",
+        "googleFamily": "Rubik:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#157944",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5E2",
+        "secondary": "#611FAD",
+        "background": "#F0F9F5",
+        "onBackground": "#0F291B",
+        "surface": "#FCFDFC",
+        "onSurface": "#0F291B",
+        "surfaceVariant": "#DFF1E7",
+        "textPrimary": "#0F291B",
+        "textSecondary": "#4A735D",
+        "outline": "#0F291B",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#157944,#178276)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #0F291B",
+        "cardBorder": "2px solid #0F291B",
+        "buttonBorder": "2px solid #0F291B",
+        "buttonShadow": "3px 3px 0 #0F291B",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "dahlia-soft",
+      "name": "Dahlia Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Sans Arabic",
+        "googleFamily": "Noto Sans Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#9619BE",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#ECD1F5",
+        "secondary": "#67750F",
+        "background": "#F7F0F9",
+        "onBackground": "#230F29",
+        "surface": "#FDFCFD",
+        "onSurface": "#230F29",
+        "surfaceVariant": "#EDDFF1",
+        "textPrimary": "#230F29",
+        "textSecondary": "#72507C",
+        "outline": "#DECEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#9619BE,#D41CB4)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(150,25,190,0.14)",
+        "cardBorder": "1px solid #DECEE3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "mustard-glass",
+      "name": "Mustard Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Kufam",
+        "googleFamily": "Kufam:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#EAF25F",
+        "onPrimary": "#181806",
+        "primaryContainer": "#505223",
+        "secondary": "#7188EF",
+        "background": "#191A0A",
+        "onBackground": "#F9FAE5",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#F9FAE5",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#F9FAE5",
+        "textSecondary": "#C0C299",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#EAF25F,#B2F368)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(234,242,95,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(113,136,239,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "ocean-paper",
+      "name": "Ocean Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Markazi Text",
+        "googleFamily": "Markazi Text:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#246D94",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1E9F5",
+        "secondary": "#9C6026",
+        "background": "#F0F6F9",
+        "onBackground": "#0F2029",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F2029",
+        "surfaceVariant": "#DFEBF1",
+        "textPrimary": "#0F2029",
+        "textSecondary": "#506D7C",
+        "outline": "#CEDCE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#246D94,#3054C5)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #0F2029",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "candy-bubble",
+      "name": "Candy Bubble",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Mada",
+        "googleFamily": "Mada:wght@400;500;600;700;900"
+      },
+      "colors": {
+        "primary": "#F36D9E",
+        "onPrimary": "#18060D",
+        "primaryContainer": "#522334",
+        "secondary": "#A6ED5E",
+        "background": "#1A0A10",
+        "onBackground": "#FAE5ED",
+        "surface": "#29141C",
+        "onSurface": "#FAE5ED",
+        "surfaceVariant": "#3D1F2A",
+        "textPrimary": "#FAE5ED",
+        "textSecondary": "#C299A8",
+        "outline": "#492734",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F36D9E,#F36F68)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "clover-line",
+      "name": "Clover Line",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Vazirmatn",
+        "googleFamily": "Vazirmatn:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#197811",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D3F5D1",
+        "secondary": "#3519B3",
+        "background": "#F1F9F0",
+        "onBackground": "#11290F",
+        "surface": "#FCFDFC",
+        "onSurface": "#11290F",
+        "surfaceVariant": "#E0F1DF",
+        "textPrimary": "#11290F",
+        "textSecondary": "#4D734A",
+        "outline": "#D0E3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#197811,#13863B)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #197811",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(25,120,17,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "royal-edge",
+      "name": "Royal Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Cairo",
+        "googleFamily": "Cairo:wght@400;600;700;800"
+      },
+      "colors": {
+        "primary": "#3A13C3",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D9D1F5",
+        "secondary": "#7D6D0C",
+        "background": "#F2F0F9",
+        "onBackground": "#150F29",
+        "surface": "#FCFCFD",
+        "onSurface": "#150F29",
+        "surfaceVariant": "#E3DFF1",
+        "textPrimary": "#150F29",
+        "textSecondary": "#59507C",
+        "outline": "#D3CEE3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#3A13C3,#9516DF)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #D3CEE3",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(58,19,195,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(58,19,195,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "copper-block",
+      "name": "Copper Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Kufi Arabic",
+        "googleFamily": "Noto Kufi Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F2AA5F",
+        "onPrimary": "#180F06",
+        "primaryContainer": "#523B23",
+        "secondary": "#5EA2ED",
+        "background": "#1A120A",
+        "onBackground": "#FAF0E5",
+        "surface": "#291F14",
+        "onSurface": "#FAF0E5",
+        "surfaceVariant": "#3D2E1F",
+        "textPrimary": "#FAF0E5",
+        "textSecondary": "#C2AE99",
+        "outline": "#FAF0E5",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F2AA5F,#F3E968)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #FAF0E5",
+        "cardBorder": "2px solid #FAF0E5",
+        "buttonBorder": "2px solid #FAF0E5",
+        "buttonShadow": "3px 3px 0 #FAF0E5",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "spearmint-soft",
+      "name": "Spearmint Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Harmattan",
+        "googleFamily": "Harmattan:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#187764",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5EE",
+        "secondary": "#A93E23",
+        "background": "#F0F9F8",
+        "onBackground": "#0F2924",
+        "surface": "#FCFDFD",
+        "onSurface": "#0F2924",
+        "surfaceVariant": "#DFF1EE",
+        "textPrimary": "#0F2924",
+        "textSecondary": "#4A736B",
+        "outline": "#CEE3DF",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#187764,#1F7E98)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(24,119,100,0.14)",
+        "cardBorder": "1px solid #CEE3DF",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    },
+    {
+      "id": "magenta-glass",
+      "name": "Magenta Glass",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Alexandria",
+        "googleFamily": "Alexandria:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F263E5",
+        "onPrimary": "#180617",
+        "primaryContainer": "#52234E",
+        "secondary": "#CFED5E",
+        "background": "#1A0A18",
+        "onBackground": "#FAE5F8",
+        "surface": "rgba(255,255,255,.07)",
+        "onSurface": "#FAE5F8",
+        "surfaceVariant": "rgba(255,255,255,.13)",
+        "textPrimary": "#FAE5F8",
+        "textSecondary": "#C299BE",
+        "outline": "rgba(255,255,255,.16)",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F263E5,#F368AC)"
+      },
+      "shapes": {
+        "small": 12,
+        "medium": 24,
+        "large": 34,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 12px 30px rgba(0,0,0,.35)",
+        "cardBorder": "1px solid rgba(255,255,255,.16)",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "16px",
+        "backgroundImage": "radial-gradient(420px 420px at 10% 0%,rgba(242,99,229,0.3),transparent),radial-gradient(380px 380px at 95% 60%,rgba(207,237,94,0.24),transparent)",
+        "backgroundSize": "auto"
+      },
+      "style": "glass"
+    },
+    {
+      "id": "chartreuse-paper",
+      "name": "Chartreuse Paper",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Noto Naskh Arabic",
+        "googleFamily": "Noto Naskh Arabic:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#4E770D",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#E7F5D1",
+        "secondary": "#1427B8",
+        "background": "#F6F9F0",
+        "onBackground": "#1F290F",
+        "surface": "#FDFDFC",
+        "onSurface": "#1F290F",
+        "surfaceVariant": "#EAF1DF",
+        "textPrimary": "#1F290F",
+        "textSecondary": "#607048",
+        "outline": "#DBE3CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#4E770D,#26850F)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 2,
+        "large": 3,
+        "button": 2
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #1F290F",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "editorial"
+    },
+    {
+      "id": "sapphire-bubble",
+      "name": "Sapphire Bubble",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "El Messiri",
+        "googleFamily": "El Messiri:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#0E4AC8",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1DCF5",
+        "secondary": "#9D5D0B",
+        "background": "#F0F3F9",
+        "onBackground": "#0F1829",
+        "surface": "#FCFCFD",
+        "onSurface": "#0F1829",
+        "surfaceVariant": "#DFE5F1",
+        "textPrimary": "#0F1829",
+        "textSecondary": "#505E7C",
+        "outline": "#CED5E3",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#0E4AC8,#2410E5)"
+      },
+      "shapes": {
+        "small": 14,
+        "medium": 28,
+        "large": 39,
+        "button": 999
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(14,74,200,0.14)",
+        "cardBorder": "none",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "pill"
+    },
+    {
+      "id": "carmine-line",
+      "name": "Carmine Line",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Lemonada",
+        "googleFamily": "Lemonada:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#F47175",
+        "onPrimary": "#180607",
+        "primaryContainer": "#522325",
+        "secondary": "#5ECBED",
+        "background": "#1A0A0A",
+        "onBackground": "#FAE5E6",
+        "surface": "#291415",
+        "onSurface": "#FAE5E6",
+        "surfaceVariant": "#3D1F20",
+        "textPrimary": "#FAE5E6",
+        "textSecondary": "#C2999A",
+        "outline": "#492728",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#F47175,#F39E68)"
+      },
+      "shapes": {
+        "small": 6,
+        "medium": 12,
+        "large": 17,
+        "button": 12
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1.5px solid #F47175",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "radial-gradient(rgba(244,113,117,0.18) 1px,transparent 1px)",
+        "backgroundSize": "16px 16px"
+      },
+      "style": "outline"
+    },
+    {
+      "id": "basil-edge",
+      "name": "Basil Edge",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Zain",
+        "googleFamily": "Zain:wght@300;400;700;800"
+      },
+      "colors": {
+        "primary": "#157A2F",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#D1F5DA",
+        "secondary": "#411EAE",
+        "background": "#F0F9F3",
+        "onBackground": "#0F2916",
+        "surface": "#FCFDFC",
+        "onSurface": "#0F2916",
+        "surfaceVariant": "#DFF1E4",
+        "textPrimary": "#0F2916",
+        "textSecondary": "#4A7354",
+        "outline": "#CEE3D4",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#157A2F,#168360)"
+      },
+      "shapes": {
+        "small": 4,
+        "medium": 6,
+        "large": 8,
+        "button": 6
+      },
+      "effects": {
+        "elevation": "none",
+        "cardBorder": "1px solid #CEE3D4",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "linear-gradient(rgba(21,122,47,0.06) 1px,transparent 1px),linear-gradient(90deg,rgba(21,122,47,0.06) 1px,transparent 1px)",
+        "backgroundSize": "24px 24px"
+      },
+      "style": "sharp"
+    },
+    {
+      "id": "lavender-block",
+      "name": "Lavender Block",
+      "mode": "dark",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Almarai",
+        "googleFamily": "Almarai:wght@400;700;800"
+      },
+      "colors": {
+        "primary": "#BC76F4",
+        "onPrimary": "#100618",
+        "primaryContainer": "#3D2352",
+        "secondary": "#EDE25E",
+        "background": "#130A1A",
+        "onBackground": "#F1E5FA",
+        "surface": "#201429",
+        "onSurface": "#F1E5FA",
+        "surfaceVariant": "#2F1F3D",
+        "textPrimary": "#F1E5FA",
+        "textSecondary": "#B099C2",
+        "outline": "#F1E5FA",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#FF7B8A"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#BC76F4,#EF68F3)"
+      },
+      "shapes": {
+        "small": 5,
+        "medium": 10,
+        "large": 14,
+        "button": 10
+      },
+      "effects": {
+        "elevation": "4px 4px 0 #F1E5FA",
+        "cardBorder": "2px solid #F1E5FA",
+        "buttonBorder": "2px solid #F1E5FA",
+        "buttonShadow": "3px 3px 0 #F1E5FA",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "brutalist"
+    },
+    {
+      "id": "butter-soft",
+      "name": "Butter Soft",
+      "mode": "light",
+      "supportsDark": false,
+      "typography": {
+        "arabicFont": "Changa",
+        "googleFamily": "Changa:wght@400;500;600;700"
+      },
+      "colors": {
+        "primary": "#7B690A",
+        "onPrimary": "#FFFFFF",
+        "primaryContainer": "#F5F0D1",
+        "secondary": "#0F56BD",
+        "background": "#F9F8F0",
+        "onBackground": "#29250F",
+        "surface": "#FDFDFC",
+        "onSurface": "#29250F",
+        "surfaceVariant": "#F1EEDF",
+        "textPrimary": "#29250F",
+        "textSecondary": "#706A48",
+        "outline": "#E3E0CE",
+        "success": "#15803D",
+        "warning": "#9A5B00",
+        "error": "#C62828"
+      },
+      "gradients": {
+        "brand": "linear-gradient(135deg,#7B690A,#617F0A)"
+      },
+      "shapes": {
+        "small": 9,
+        "medium": 18,
+        "large": 25,
+        "button": 18
+      },
+      "effects": {
+        "elevation": "0 8px 22px rgba(123,105,10,0.14)",
+        "cardBorder": "1px solid #E3E0CE",
+        "buttonBorder": "none",
+        "buttonShadow": "none",
+        "glassBlur": "0px",
+        "backgroundImage": "none",
+        "backgroundSize": "auto"
+      },
+      "style": "soft"
+    }
+  ]
+}
